@@ -1,4 +1,4 @@
-# Epic claude usage tracker
+# Epic claude control panel
 
 A tiny Chrome extension for **claude.ai**. It does two things:
 
