@@ -1,13 +1,21 @@
 {
   "manifest_version": 3,
   "name": "Epic claude usage tracker",
-  "version": "1.3.0",
-  "description": "Session and weekly usage limits, always visible on claude.ai.",
-  "permissions": ["storage"],
+  "version": "1.4.1",
+  "description": "Session and weekly usage limits always visible on claude.ai, plus multi-select, color labels, move and delete for chats in the sidebar.",
+  "permissions": [
+    "storage"
+  ],
   "content_scripts": [
     {
-      "matches": ["https://claude.ai/*"],
-      "js": ["font.js", "content.js"],
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "font.js",
+        "content.js",
+        "sidebar.js"
+      ],
       "run_at": "document_idle"
     }
   ],
